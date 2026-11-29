@@ -18,10 +18,11 @@ Physician and epidemiologist. MBChB Nairobi, MSc Global Health Sciences Oxford. 
 
 | Repository | What it is |
 | --- | --- |
+| [health-data-quality-toolkit](https://github.com/wachisai/health-data-quality-toolkit) | The WHO Data Quality Review desk review as code: completeness, timeliness, outliers and internal consistency for any DHIS2-style export, with a suggested action for every finding. Finds every one of 62 planted errors and stays quiet on clean data. 60 tests. |
 | [chw-voice-pipeline](https://github.com/wachisai/chw-voice-pipeline) | Community health referrals captured by voice note and structured into the 22 MOH-100 fields. Under KES 1 per referral, computed from metered usage. 20 tests, no API key needed. |
 | [epidemic-intel](https://github.com/wachisai/epidemic-intel) | Outbreak analytics: nowcasting the incomplete tail, Cori-method Rt, dual case fatality ratios, as-of reconstruction. Every estimator cites its method. 40 tests. |
 
-Both run on synthetic data and carry no client data. Client work is not published here.
+All three run on synthetic data and carry no client data. Client work is not published here.
 
 ### Tools
 
