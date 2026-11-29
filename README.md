@@ -2,7 +2,7 @@
 
 I help health programmes and organisations in Africa move AI from pilot to everyday use, safely and with evidence that it works.
 
-Physician and epidemiologist. MBChB Nairobi, MSc Global Health Sciences Oxford. Director at [Statsspeak Group](https://statsspeak.co.ke) and founder of [Macho AI](https://www.macho.ke). Thirteen years at the Clinton Health Access Initiative, latterly as Senior Program Director for Vaccines and Digital Health. Gavi Independent Review Board. WHO Technical Advisory Group on digital technologies for assistive technology.
+Physician and epidemiologist. MBChB Nairobi, MSc Global Health Sciences Oxford. Director at [Statsspeak Group](https://statsspeak.co.ke) and founder of [Macho AI](https://www.macho.ke). Thirteen years at the Clinton Health Access Initiative, latterly as Senior Program Director for Vaccines and Digital Health. Gavi Independent Review Committee. WHO Technical Advisory Group on digital technologies for access to assistive technology.
 
 ### What I work on
 
